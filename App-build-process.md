@@ -19,8 +19,8 @@ Only for macOS:
 
 ```sh
 npm install
-
-gulp build
+npm run dev
+npm run build
 ```
 
 ## keytar, sharp and node-expat node modules compilation

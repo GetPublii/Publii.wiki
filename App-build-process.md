@@ -31,4 +31,4 @@ Run the following command in the directory of these modules:
 node-gyp rebuild --target=ELECTRON_VERSION --arch=x64 --dist-url=https://atom.io/download/atom-shell
 ```
 
-ELECTRON_VERSION - replace with current version of the Electron used in the app.
+**ELECTRON_VERSION** - replace with current version of the Electron used in the app.

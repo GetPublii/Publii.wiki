@@ -1,0 +1,1 @@
+When user will change a website name and will try to restore a backup of the website with old name it can cause an application crash.

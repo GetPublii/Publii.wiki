@@ -1,0 +1,32 @@
+## Required software
+
+For app build you will need the following software installed:
+
+* **node.js** (8.*)
+* **npm (>= 5.*)** 
+* **python** (>= 2.5.0 && < 3.0.0)
+* **electron**, **electron-packager**, **node-gyp** and **gulp** node.js modules installed globally
+
+Only for Windows:
+
+* `npm install --global --production windows-build-tools`
+
+Only for macOS:
+
+* Install XCode
+
+## Build process
+
+```sh
+npm install
+
+gulp build
+```
+
+## keytar, sharp and node-expat node modules compilation
+
+```sh
+node-gyp rebuild --target=ELECTRON_VERSION --arch=x64 --dist-url=https://atom.io/download/atom-shell
+```
+
+ELECTRON_VERSION - replace with current version of the Electron used in the app.

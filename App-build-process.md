@@ -25,6 +25,8 @@ gulp build
 
 ## keytar, sharp and node-expat node modules compilation
 
+Run the following command in the directory of these modules:
+
 ```sh
 node-gyp rebuild --target=ELECTRON_VERSION --arch=x64 --dist-url=https://atom.io/download/atom-shell
 ```

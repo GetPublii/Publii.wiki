@@ -1,3 +1,5 @@
+These changes are stored here for a reference (in order to avoid removing some files without a reason).
+
 # TinyMCE
 
 * Custom changes inside the image plugin - for using custom classes for the figure element

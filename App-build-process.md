@@ -5,7 +5,7 @@ For app build you will need the following software installed:
 * **node.js** (8.*)
 * **npm (>= 5.*)** 
 * **python** (>= 2.5.0 && < 3.0.0)
-* **electron**, **electron-packager**, **node-gyp** and **gulp** node.js modules installed globally
+* **electron** (in version used by Publii), **electron-packager**, **node-gyp** and **gulp** node.js modules installed globally
 
 Only for Windows:
 

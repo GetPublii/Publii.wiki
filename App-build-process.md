@@ -25,12 +25,21 @@ cd app
 npm install
 cd ..
 npm run dev
+```
+
+When the files are compiled run:
+
+```sh
 npm run build
 ```
 
 ## keytar, sharp and node-expat node modules compilation
 
-Run the following command in the directory of these modules:
+If you get errors regarding improper version of some node modules according to your node.js version, run the following command in the directory of these modules:
+
+- app/node_modules/keytar
+- app/node_modules/sharp
+- app/node_modules/node-expar
 
 ```sh
 node-gyp rebuild --target=ELECTRON_VERSION --arch=x64 --dist-url=https://atom.io/download/atom-shell

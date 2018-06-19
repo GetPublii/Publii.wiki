@@ -17,8 +17,13 @@ Only for macOS:
 
 ## Build process
 
+In the root project directory run:
+
 ```sh
 npm install
+cd app
+npm install
+cd ..
 npm run dev
 npm run build
 ```

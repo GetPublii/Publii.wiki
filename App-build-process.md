@@ -30,8 +30,25 @@ npm run dev
 When the files are compiled run:
 
 ```sh
+gulp prepare-editor-css
+```
+Then create the **app/dist/vendor** catalog and copy the following catalogs to this newly created **vendor** catalog:
+
+- app/src/helpers/vendor/jquery
+- app/src/helpers/vendor/tinymce
+
+Now you can run the Publii app:
+
+```
 npm run build
 ```
+Please remember to have running the dev command in the second terminal process:
+
+```
+npm run dev
+```
+
+It will allows you to refresh the app with changes without app restart - just click `Ctrl+R` shortcut to refresh the app.
 
 ## keytar, sharp and node-expat node modules compilation
 
@@ -47,6 +64,14 @@ node-gyp rebuild --target=ELECTRON_VERSION --arch=x64 --dist-url=https://atom.io
 
 **ELECTRON_VERSION** - replace with current version of the Electron used in the app.
 
-## Permission issues
+## Known issues
+
+### Not refresh the app in these views
+
+- Post editor
+
+After refreshing the app under development mode in the above views, the app will crash.
+
+### Permission issues
 
 If you have problems with the E_ACCESS, you can try to add in the npm commands the following params: `--unsafe-perm=true --allow-root`.

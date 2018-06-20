@@ -46,3 +46,7 @@ node-gyp rebuild --target=ELECTRON_VERSION --arch=x64 --dist-url=https://atom.io
 ```
 
 **ELECTRON_VERSION** - replace with current version of the Electron used in the app.
+
+## Permission issues
+
+If you have problems with the E_ACCESS, you can try to add in the npm commands the following params: `--unsafe-perm=true --allow-root`.

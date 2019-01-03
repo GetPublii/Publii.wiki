@@ -57,12 +57,15 @@ If you get errors regarding improper version of some node modules according to y
 - app/node_modules/keytar
 - app/node_modules/sharp
 - app/node_modules/node-expat
+- app/node_modules/better-sqlite3
 
 ```sh
 node-gyp rebuild --target=ELECTRON_VERSION --arch=x64 --dist-url=https://atom.io/download/electron
 ```
 
 **ELECTRON_VERSION** - replace with current version of the Electron used in the app.
+
+Alternatively you can use `electron-rebuild` if installed globally under the `app/` directory
 
 ## Known issues
 

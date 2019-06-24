@@ -67,6 +67,10 @@ node-gyp rebuild --target=ELECTRON_VERSION --arch=x64 --dist-url=https://atom.io
 
 Alternatively you can use `electron-rebuild` if installed globally under the `app/` directory
 
+## Sharp on macOS
+
+Before creating installer copy `app/node_modules/sharp/vendor/lib` catalog to the `Publii.app` generated with `npm run packager:osx` - without it, the sharp library won't work.
+
 ## Known issues
 
 ### Not refresh the app in these views

@@ -69,7 +69,13 @@ Alternatively you can use `electron-rebuild` if installed globally under the `ap
 
 ## Sharp on macOS
 
-Before creating installer copy `app/node_modules/sharp/vendor/lib` catalog to the `Publii.app` generated with `npm run packager:osx` - without it, the sharp library won't work.
+Before creating installer, please copy `app/node_modules/sharp/vendor/lib` catalog to the `Publii.app` generated with `npm run packager:osx` - without it, the sharp library won't work.
+
+Also after the catalog copy operation it can be required to do:
+
+```
+npm run osx-sign
+```
 
 ## Known issues
 

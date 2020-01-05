@@ -1,0 +1,13 @@
+It is a list of custom changes applied to the 3rd party libraries used in Publii.
+
+# TinyMCE
+
+* (Last change: 06.I.2020) Custom changes inside the autosave plugin - for using custom ID in the local storage
+* (Last change: 06.I.2020) Custom changes inside the image plugin - for using custom classes for the figure element
+* (Last change: 06.I.2020) Custom changes inside the media plugin - for using custom figure wrappers around HTML output
+
+# FTP node module
+
+* `socket.setKeepAlive(true)` -> `socket.setKeepAlive(false)`
+
+Moved to the custom modules section in the back-end in order to avoid issues with future package updates.

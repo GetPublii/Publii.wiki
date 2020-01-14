@@ -64,7 +64,6 @@ If you get errors regarding improper version of some node modules according to y
 
 - app/node_modules/keytar
 - app/node_modules/sharp
-- app/node_modules/node-expat
 - app/node_modules/better-sqlite3
 
 ```sh

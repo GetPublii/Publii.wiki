@@ -5,6 +5,7 @@ It is a list of custom changes applied to the 3rd party libraries used in Publii
 * (Last change: 06.I.2020) Custom changes inside the autosave plugin - for using custom ID in the local storage
 * (Last change: 06.I.2020) Custom changes inside the image plugin - for using custom classes for the figure element
 * (Last change: 08.I.2020) Custom changes inside the media plugin - for using custom figure wrappers around HTML output and removed protocol-less URLs to the videos
+* (Last change: 29.VII.2020) Custom changes inside the media plugin - disabled protocol-less URLs to videos - improved regexps
 
 # FTP node module
 

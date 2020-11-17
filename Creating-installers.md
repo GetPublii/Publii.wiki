@@ -21,6 +21,5 @@ Run in the root directory:
 ```sh
 npm run packager:win
 ```
-The **Publii-win32-x64** directory will be created during this process.
 
-When process will finish - copy file **publii.iss** to that directory and open it with [Inno Setup](http://www.jrsoftware.org/isinfo.php).
+The **Publii-win32-x64** directory will be created during this process.

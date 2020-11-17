@@ -11,11 +11,6 @@ Run in the root directory:
 ```sh
 npm run packager:osx
 ```
-When the process will finish run:
-
-```sh
-gulp create-mac-installer
-```
 
 The **Publii.dmg** package will be created in the root directory.
 

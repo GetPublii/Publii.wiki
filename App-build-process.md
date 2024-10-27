@@ -2,9 +2,9 @@
 
 For app build you will need the following software installed:
 
-* **node.js** (16.*)
-* **npm (>= 8.*)** 
-* **python** (>= 2.5.0 && < 3.0.0)
+* **node.js** (20.*)
+* **npm (>= 10.*)** 
+* **python** (>= 2.5.0 && < 3.12.0)
 * **electron** (in version used by Publii), **electron-packager**, **node-gyp** and **gulp** node.js modules installed globally
 
 Only for Windows:
@@ -29,21 +29,10 @@ npm run dev
 
 2. When the files are compiled run:
 
-(Since Publii 1.0.0):
 
 ```sh
 npm run prepare-editor
 ```
-
-(For Publii < 1.0.0):
-
-```sh
-gulp prepare-editor-css
-```
-Then create the **app/dist/vendor** catalog and copy the following catalogs to this newly created **vendor** catalog:
-
-- app/src/helpers/vendor/jquery
-- app/src/helpers/vendor/tinymce
 
 
 3. Now you can run the Publii app:

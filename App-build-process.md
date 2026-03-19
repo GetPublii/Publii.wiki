@@ -70,7 +70,3 @@ Alternatively you can use `electron-rebuild` if installed globally under the `ap
 - Post editor
 
 After refreshing the app under development mode in the above views, the app will crash.
-
-### Permission issues
-
-If you have problems with the E_ACCESS, you can try to add in the npm commands the following params: `--unsafe-perm=true --allow-root`.
